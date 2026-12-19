@@ -10,6 +10,10 @@
         "baseHref": "/ca/",
         "translation": "apps/client/src/locales/messages.ca.xlf"
       },
+      "da": {
+        "baseHref": "/da/",
+        "translation": "apps/client/src/locales/messages.da.xlf"
+      },
       "de": {
         "baseHref": "/de/",
         "translation": "apps/client/src/locales/messages.de.xlf"
@@ -97,6 +101,10 @@
         "development-ca": {
           "baseHref": "/ca/",
           "localize": ["ca"]
+        },
+        "development-da": {
+          "baseHref": "/da/",
+          "localize": ["da"]
         },
         "development-de": {
           "baseHref": "/de/",
@@ -230,6 +238,9 @@
         "development-ca": {
           "buildTarget": "client:build:development-ca"
         },
+        "development-da": {
+          "buildTarget": "client:build:development-da"
+        },
         "development-de": {
           "buildTarget": "client:build:development-de"
         },
@@ -283,6 +294,7 @@
         "outputPath": "src/locales",
         "targetFiles": [
           "messages.ca.xlf",
+          "messages.da.xlf",
           "messages.de.xlf",
           "messages.es.xlf",
           "messages.fr.xlf",

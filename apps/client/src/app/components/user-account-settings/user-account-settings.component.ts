@@ -106,6 +106,7 @@ export class GfUserAccountSettingsComponent implements OnInit {
   protected readonly language = document.documentElement.lang;
   protected locales = [
     'ca',
+    'da',
     'de',
     'de-CH',
     'en-GB',

@@ -29,6 +29,7 @@ import {
 } from 'date-fns';
 import {
   ca,
+  da,
   de,
   es,
   fr,
@@ -415,6 +416,8 @@ export function getCountryName({ code }: { code: string }): string {
 export function getDateFnsLocale(aLanguageCode?: string) {
   if (aLanguageCode === 'ca') {
     return ca;
+  } else if (aLanguageCode === 'da') {
+    return da;
   } else if (aLanguageCode === 'de') {
     return de;
   } else if (aLanguageCode === 'es') {
